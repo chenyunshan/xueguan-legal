@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="拾遗学馆隐私政策：我们如何收集、使用和保护你的个人信息">
+<title>拾遗学馆 · 隐私政策</title>
+<style>
+  *,*::before,*::after { box-sizing: border-box; }
+  body { margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #FFF9F0; color: #2a2a2a; line-height: 1.8; -webkit-font-smoothing: antialiased; }
+  .container { max-width: 720px; margin: 0 auto; padding: 24px 20px 80px; }
+  .nav { padding: 16px 0; border-bottom: 1px solid #ECE4D4; margin-bottom: 24px; font-size: 14px; }
+  .nav a { color: #2A5BA5; text-decoration: none; }
+  header { text-align: center; padding: 16px 0 24px; border-bottom: 2px solid #ECE4D4; margin-bottom: 24px; }
+  h1 { font-size: 32px; margin: 0 0 8px; color: #2a2a2a; font-weight: 700; }
+  .meta { color: #888; font-size: 14px; }
+  h2 { font-size: 22px; margin: 32px 0 12px; padding: 12px 16px; background: #FBF8F2; border-left: 4px solid #C0945A; color: #2a2a2a; }
+  h3 { font-size: 18px; margin: 20px 0 8px; color: #5a5a5a; }
+  p { margin: 8px 0; }
+  ul { padding-left: 24px; margin: 8px 0; }
+  li { margin: 6px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  th, td { border: 1px solid #ECE4D4; padding: 10px 12px; text-align: left; }
+  th { background: #FBF8F2; font-weight: 600; }
+  strong, .strong { font-weight: 700; color: #C0541A; }
+  .callout { background: #F0F8F0; border-left: 4px solid #2D6A2D; padding: 12px 16px; margin: 16px 0; border-radius: 4px; color: #2D6A2D; }
+  .warn { background: #FFF1ED; border-left: 4px solid #D04A1E; padding: 12px 16px; margin: 16px 0; border-radius: 4px; color: #9a3a1a; }
+  footer { text-align: center; margin-top: 48px; padding-top: 24px; border-top: 1px solid #ECE4D4; color: #888; font-size: 13px; line-height: 1.8; }
+  footer a { color: #2A5BA5; text-decoration: none; }
+  code { background: #F3F0EA; padding: 2px 6px; border-radius: 3px; font-family: "Courier New", monospace; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="nav"><a href="./index.html">← 返回</a></div>
+
+  <header>
+    <h1>📜 隐私政策</h1>
+    <div class="meta">拾遗学馆 · 生效日期 2026-04-26 · 最后更新 2026-04-26</div>
+  </header>
+
+  <h2>一、说在前面</h2>
+  <p>「拾遗学馆」（以下简称「本小程序」）是一个<strong>家庭学习陪伴工具</strong>，由独立开发者运营，<strong>非商业产品</strong>，<strong>不收集任何与本小程序功能无关的信息</strong>。</p>
+  <p>我们重视并保护用户（特别是未成年人）的个人信息。请在使用前仔细阅读本隐私政策。<strong>继续使用即表示你同意本政策</strong>。</p>
+  <div class="callout">如果你或孩子未满 14 岁，请<strong>家长或监护人</strong>阅读并同意本政策后再使用。</div>
+
+  <h2>二、我们收集什么信息</h2>
+
+  <h3>2.1 自动收集（最小必要）</h3>
+  <table>
+    <tr><th>信息</th><th>用途</th><th>存储位置</th></tr>
+    <tr><td>微信 OpenID</td><td>识别用户身份、家庭归属</td><td>腾讯云开发数据库（中国大陆）</td></tr>
+    <tr><td>微信昵称、头像（可选）</td><td>家庭页显示称呼，可改可清除</td><td>同上</td></tr>
+    <tr><td>设备类型（iOS/Android）</td><td>仅在反馈记录中保存，便于排查问题</td><td>同上</td></tr>
+    <tr><td>小程序版本号</td><td>同上</td><td>同上</td></tr>
+  </table>
+
+  <h3>2.2 用户主动提供</h3>
+  <table>
+    <tr><th>信息</th><th>用途</th><th>存储位置</th></tr>
+    <tr><td>孩子档案（姓名、年级、头像）</td><td>多孩子区分错题归属</td><td>腾讯云开发数据库</td></tr>
+    <tr><td>错题图片</td><td>AI 识别题目并生成讲解</td><td>腾讯云存储</td></tr>
+    <tr><td>错题文本</td><td>错题本主功能、复习排课</td><td>腾讯云开发数据库</td></tr>
+    <tr><td>录音（古诗跟读）</td><td>ASR 识别后<strong>立即删除</strong>音频文件，仅保留评分结果</td><td>腾讯云存储（识别后即删）</td></tr>
+    <tr><td>评价 & 留言</td><td>反馈给开发者改进产品</td><td>腾讯云开发数据库</td></tr>
+    <tr><td>AI 服务 API Key</td><td>调用对应 AI 服务</td><td>腾讯云开发数据库（家庭专属）</td></tr>
+  </table>
+
+  <h3>2.3 不收集的信息</h3>
+  <p>我们 <strong>不收集</strong>：</p>
+  <ul>
+    <li>通讯录、地理位置、设备唯一识别码</li>
+    <li>浏览历史、其他 App 信息</li>
+    <li>银行卡、支付信息</li>
+    <li>与学习功能无关的任何信息</li>
+  </ul>
+
+  <h2>三、信息如何使用</h2>
+
+  <h3>3.1 用于本小程序功能</h3>
+  <p>收集的信息<strong>仅用于</strong>提供错题本、古诗、复习等核心功能；改进产品（基于反馈）。</p>
+
+  <h3>3.2 AI 服务调用</h3>
+  <p><strong>关键说明</strong>：本小程序的 AI 功能（拍题识别、讲解生成、朗读、跟读评分等）需调用第三方 AI 服务商（如智谱、阿里百炼、DeepSeek 等）。</p>
+  <p><strong>默认情况下</strong>：</p>
+  <ul>
+    <li>你必须在「我的 → AI 服务密钥」配置自己的 API 密钥</li>
+    <li>AI 调用在<strong>你的账号下</strong>计费，<strong>不经过开发者</strong></li>
+    <li>错题图片、文本会发送给你选择的 AI 服务商</li>
+  </ul>
+  <p><strong>密钥安全</strong>：</p>
+  <ul>
+    <li>密钥存储在<strong>你家庭专属的云端数据库</strong>，其他家庭、其他用户、开发者均无权读取明文</li>
+    <li>状态接口仅返回密钥末 4 位用于显示</li>
+    <li>你随时可以在「我的 → AI 服务密钥」清除</li>
+  </ul>
+
+  <h3>3.3 不会做的事</h3>
+  <div class="warn">
+    我们 <strong>绝不会</strong>：把你的信息卖给第三方；把家庭间的数据互通（每个家庭的数据物理隔离）；用 AI 训练数据上传到非授权服务；用错题数据做广告画像。
+  </div>
+
+  <h2>四、信息存储与安全</h2>
+
+  <h3>4.1 存储位置</h3>
+  <p>所有数据存储在<strong>腾讯云开发</strong>（CloudBase）的中国大陆数据中心，遵守中国法律法规。</p>
+
+  <h3>4.2 数据隔离</h3>
+  <ul>
+    <li><strong>家庭维度隔离</strong>：每条数据带 <code>familyId</code>，不同家庭物理隔离</li>
+    <li><strong>数据库权限</strong>：所有业务集合「仅管理员可读写」，客户端无法直读库</li>
+    <li><strong>文件权限</strong>：错题图片仅家庭成员通过云函数代理获取临时 URL，2 小时过期</li>
+  </ul>
+
+  <h3>4.3 安全措施</h3>
+  <ul>
+    <li>全程 HTTPS 传输</li>
+    <li>微信小程序经过腾讯官方代码审核才能上架</li>
+    <li>密钥不以明文形式回传到客户端</li>
+    <li>所有 AI 输出经微信官方 <code>cloud.openapi.security.msgSecCheck</code> 审核</li>
+  </ul>
+
+  <h2>五、信息保留与删除</h2>
+
+  <h3>5.1 数据保留时间</h3>
+  <ul>
+    <li><strong>错题、复习记录</strong>：用户主动删除前一直保留</li>
+    <li><strong>录音文件</strong>：评分后立即删除（不保留）</li>
+    <li><strong>临时图片 URL</strong>：2 小时过期</li>
+    <li><strong>反馈记录</strong>：长期保留（用于跟进问题）</li>
+  </ul>
+
+  <h3>5.2 用户的删除权</h3>
+  <table>
+    <tr><th>删除范围</th><th>操作位置</th></tr>
+    <tr><td>单条错题</td><td>错题列表长按 / 详情页底部</td></tr>
+    <tr><td>单个孩子档案</td><td>我的 → 孩子档案管理 → 删除</td></tr>
+    <tr><td>整个家庭数据</td><td>我的 → 解散家庭（owner 操作）</td></tr>
+    <tr><td>退出家庭（保留家庭，仅退出自己）</td><td>我的 → 退出家庭</td></tr>
+    <tr><td>AI 服务密钥</td><td>我的 → AI 服务密钥 → 清除</td></tr>
+  </table>
+
+  <h3>5.3 注销账号</h3>
+  <p>如需彻底注销，请通过邮件联系开发者：<a href="mailto:chen_mail_box@163.com">chen_mail_box@163.com</a>，我们会在 7 个工作日内处理。</p>
+
+  <h2>六、未成年人保护</h2>
+  <p>本小程序面向<strong>家庭场景</strong>，使用对象包含未成年人。</p>
+  <ul>
+    <li>必须由<strong>家长 / 监护人</strong>配置和管理</li>
+    <li>提供<strong>家长锁 PIN</strong>功能，保护"解散家庭/踢成员"等敏感操作</li>
+    <li>不收集与学习功能无关的未成年人信息</li>
+    <li>不向未成年人推送任何广告或商业内容</li>
+  </ul>
+
+  <h2>七、第三方服务</h2>
+  <table>
+    <tr><th>服务方</th><th>用途</th></tr>
+    <tr><td>微信小程序平台（腾讯）</td><td>平台运行</td></tr>
+    <tr><td>腾讯云开发 CloudBase</td><td>数据存储 + 云函数</td></tr>
+    <tr><td>用户配置的 AI 服务商<br>（智谱、阿里百炼、DeepSeek 等）</td><td>AI 识别 + 讲解生成</td></tr>
+  </table>
+  <div class="warn">
+    <strong>重要</strong>：你向 AI 服务商发送的内容（题目图片、文本）受<strong>对应服务商的隐私政策</strong>约束，开发者无法控制。建议你阅读对应服务商隐私政策后再使用。
+  </div>
+
+  <h2>八、Cookie 与本地存储</h2>
+  <p>本小程序使用微信小程序的 <code>wx.setStorageSync</code>：</p>
+  <ul>
+    <li>仅缓存当前选中的孩子 ID（<code>currentChildId</code>）</li>
+    <li>仅缓存图片头像本地预览（avatarCache）</li>
+    <li>仅记录隐私政策同意版本号（<code>privacyConsentVersion</code>）</li>
+    <li>不使用 Cookie / 跨站追踪 / 第三方分析 SDK</li>
+  </ul>
+
+  <h2>九、政策变更</h2>
+  <p>本政策可能因功能调整而修订。重大变更我们会在小程序内显著提示。继续使用视为接受新版本。</p>
+
+  <h2>十、联系方式</h2>
+  <p>如对本政策有任何疑问、投诉、或需行使你的数据权利：</p>
+  <p>📧 <strong>开发者邮箱</strong>：<a href="mailto:chen_mail_box@163.com">chen_mail_box@163.com</a></p>
+  <p>请在邮件标题注明「拾遗学馆-隐私问题」，我们会尽快回复。</p>
+
+  <footer>
+    本政策由独立开发者编写，已尽力清晰说明。<br>
+    <a href="./user-agreement.html">查看用户协议</a> | <a href="./index.html">返回目录</a>
+  </footer>
+</div>
+</body>
+</html>
